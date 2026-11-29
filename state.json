@@ -82,6 +82,10 @@
     "2026-11-27": {
      "count": 0,
      "uniques": 0
+    },
+    "2026-11-28": {
+     "count": 0,
+     "uniques": 0
     }
    },
    "clones": {
@@ -164,6 +168,10 @@
     "2026-11-27": {
      "count": 0,
      "uniques": 0
+    },
+    "2026-11-28": {
+     "count": 0,
+     "uniques": 0
     }
    },
    "referrers": {
@@ -213,6 +221,13 @@
      {
       "referrer": "github.com",
       "count": 3,
+      "uniques": 1
+     }
+    ],
+    "2026-11-29": [
+     {
+      "referrer": "github.com",
+      "count": 2,
       "uniques": 1
      }
     ]
@@ -266,6 +281,13 @@
       "count": 3,
       "uniques": 1
      }
+    ],
+    "2026-11-29": [
+     {
+      "path": "/wi24rd-com/grimnir",
+      "count": 2,
+      "uniques": 1
+     }
     ]
    },
    "downloads": {
@@ -290,12 +312,12 @@
     }
    },
    "last_success": {
-    "meta": "2026-11-28",
-    "downloads": "2026-11-28",
-    "views": "2026-11-28",
-    "clones": "2026-11-28",
-    "referrers": "2026-11-28",
-    "paths": "2026-11-28"
+    "meta": "2026-11-29",
+    "downloads": "2026-11-29",
+    "views": "2026-11-29",
+    "clones": "2026-11-29",
+    "referrers": "2026-11-29",
+    "paths": "2026-11-29"
    }
   },
   "wi24rd-com/huginn-muninn": {
@@ -377,6 +399,10 @@
      "uniques": 6
     },
     "2026-11-27": {
+     "count": 0,
+     "uniques": 0
+    },
+    "2026-11-28": {
      "count": 0,
      "uniques": 0
     }
@@ -461,6 +487,10 @@
     "2026-11-27": {
      "count": 3,
      "uniques": 2
+    },
+    "2026-11-28": {
+     "count": 0,
+     "uniques": 0
     }
    },
    "referrers": {
@@ -510,6 +540,13 @@
      {
       "referrer": "github.com",
       "count": 13,
+      "uniques": 1
+     }
+    ],
+    "2026-11-29": [
+     {
+      "referrer": "github.com",
+      "count": 8,
       "uniques": 1
      }
     ]
@@ -878,6 +915,58 @@
       "count": 1,
       "uniques": 1
      }
+    ],
+    "2026-11-29": [
+     {
+      "path": "/wi24rd-com/huginn-muninn",
+      "count": 16,
+      "uniques": 5
+     },
+     {
+      "path": "/wi24rd-com/huginn-muninn/actions",
+      "count": 4,
+      "uniques": 1
+     },
+     {
+      "path": "/wi24rd-com/huginn-muninn/releases/tag/v1.1.0",
+      "count": 3,
+      "uniques": 2
+     },
+     {
+      "path": "/wi24rd-com/huginn-muninn/actions/runs/44147884164",
+      "count": 3,
+      "uniques": 1
+     },
+     {
+      "path": "/wi24rd-com/huginn-muninn/actions/runs/44588647399",
+      "count": 3,
+      "uniques": 1
+     },
+     {
+      "path": "/wi24rd-com/huginn-muninn/actions/workflows/ci.yml",
+      "count": 3,
+      "uniques": 1
+     },
+     {
+      "path": "/wi24rd-com/huginn-muninn/blob/main/docs/manual/en/00-index.md",
+      "count": 1,
+      "uniques": 1
+     },
+     {
+      "path": "/wi24rd-com/huginn-muninn/blob/main/docs/manual/en/20-installation.md",
+      "count": 1,
+      "uniques": 1
+     },
+     {
+      "path": "/wi24rd-com/huginn-muninn/blob/main/docs/manual/en/31-cloudflare.md",
+      "count": 1,
+      "uniques": 1
+     },
+     {
+      "path": "/wi24rd-com/huginn-muninn/blob/main/docs/manual/en/70-data.md",
+      "count": 1,
+      "uniques": 1
+     }
     ]
    },
    "downloads": {
@@ -902,12 +991,12 @@
     }
    },
    "last_success": {
-    "meta": "2026-11-28",
-    "downloads": "2026-11-28",
-    "views": "2026-11-28",
-    "clones": "2026-11-28",
-    "referrers": "2026-11-28",
-    "paths": "2026-11-28"
+    "meta": "2026-11-29",
+    "downloads": "2026-11-29",
+    "views": "2026-11-29",
+    "clones": "2026-11-29",
+    "referrers": "2026-11-29",
+    "paths": "2026-11-29"
    }
   },
   "wi24rd-com/mimir": {
@@ -989,6 +1078,10 @@
      "uniques": 0
     },
     "2026-11-27": {
+     "count": 0,
+     "uniques": 0
+    },
+    "2026-11-28": {
      "count": 0,
      "uniques": 0
     }
@@ -1073,6 +1166,10 @@
     "2026-11-27": {
      "count": 0,
      "uniques": 0
+    },
+    "2026-11-28": {
+     "count": 1,
+     "uniques": 1
     }
    },
    "referrers": {
@@ -1119,6 +1216,13 @@
      }
     ],
     "2026-11-28": [
+     {
+      "referrer": "github.com",
+      "count": 6,
+      "uniques": 2
+     }
+    ],
+    "2026-11-29": [
      {
       "referrer": "github.com",
       "count": 6,
@@ -1345,6 +1449,38 @@
       "count": 1,
       "uniques": 1
      }
+    ],
+    "2026-11-29": [
+     {
+      "path": "/wi24rd-com/mimir",
+      "count": 7,
+      "uniques": 2
+     },
+     {
+      "path": "/wi24rd-com/mimir/actions",
+      "count": 2,
+      "uniques": 1
+     },
+     {
+      "path": "/wi24rd-com/mimir/blob/main/docs/kit/LICENSE",
+      "count": 2,
+      "uniques": 1
+     },
+     {
+      "path": "/wi24rd-com/mimir/blob/main/docs/kit/LICENSE.md",
+      "count": 1,
+      "uniques": 1
+     },
+     {
+      "path": "/wi24rd-com/mimir/tree/main/asewave",
+      "count": 1,
+      "uniques": 1
+     },
+     {
+      "path": "/wi24rd-com/mimir/tree/main/docs/kit",
+      "count": 1,
+      "uniques": 1
+     }
     ]
    },
    "downloads": {},
@@ -1356,12 +1492,12 @@
     }
    },
    "last_success": {
-    "meta": "2026-11-28",
-    "downloads": "2026-11-28",
-    "views": "2026-11-28",
-    "clones": "2026-11-28",
-    "referrers": "2026-11-28",
-    "paths": "2026-11-28"
+    "meta": "2026-11-29",
+    "downloads": "2026-11-29",
+    "views": "2026-11-29",
+    "clones": "2026-11-29",
+    "referrers": "2026-11-29",
+    "paths": "2026-11-29"
    }
   },
   "wi24rd-com/wi24rd-com": {
@@ -1443,6 +1579,10 @@
      "uniques": 0
     },
     "2026-11-27": {
+     "count": 0,
+     "uniques": 0
+    },
+    "2026-11-28": {
      "count": 0,
      "uniques": 0
     }
@@ -1527,6 +1667,10 @@
     "2026-11-27": {
      "count": 0,
      "uniques": 0
+    },
+    "2026-11-28": {
+     "count": 1,
+     "uniques": 1
     }
    },
    "referrers": {
@@ -1536,7 +1680,8 @@
     "2026-11-25": [],
     "2026-11-26": [],
     "2026-11-27": [],
-    "2026-11-28": []
+    "2026-11-28": [],
+    "2026-11-29": []
    },
    "paths": {
     "2026-11-22": [],
@@ -1545,7 +1690,8 @@
     "2026-11-25": [],
     "2026-11-26": [],
     "2026-11-27": [],
-    "2026-11-28": []
+    "2026-11-28": [],
+    "2026-11-29": []
    },
    "downloads": {},
    "meta": {
@@ -1556,12 +1702,12 @@
     }
    },
    "last_success": {
-    "meta": "2026-11-28",
-    "downloads": "2026-11-28",
-    "views": "2026-11-28",
-    "clones": "2026-11-28",
-    "referrers": "2026-11-28",
-    "paths": "2026-11-28"
+    "meta": "2026-11-29",
+    "downloads": "2026-11-29",
+    "views": "2026-11-29",
+    "clones": "2026-11-29",
+    "referrers": "2026-11-29",
+    "paths": "2026-11-29"
    }
   },
   "wi24rd-com/Wi24rd-FTP": {
@@ -1643,6 +1789,10 @@
      "uniques": 0
     },
     "2026-11-27": {
+     "count": 0,
+     "uniques": 0
+    },
+    "2026-11-28": {
      "count": 0,
      "uniques": 0
     }
@@ -1727,6 +1877,10 @@
     "2026-11-27": {
      "count": 0,
      "uniques": 0
+    },
+    "2026-11-28": {
+     "count": 1,
+     "uniques": 1
     }
    },
    "referrers": {
@@ -1778,7 +1932,8 @@
       "count": 1,
       "uniques": 1
      }
-    ]
+    ],
+    "2026-11-29": []
    },
    "paths": {
     "2026-11-22": [
@@ -1864,7 +2019,8 @@
       "count": 1,
       "uniques": 1
      }
-    ]
+    ],
+    "2026-11-29": []
    },
    "downloads": {
     "v1.0.1/SHA256SUMS.txt": [
@@ -1894,12 +2050,12 @@
     }
    },
    "last_success": {
-    "meta": "2026-11-28",
-    "downloads": "2026-11-28",
-    "views": "2026-11-28",
-    "clones": "2026-11-28",
-    "referrers": "2026-11-28",
-    "paths": "2026-11-28"
+    "meta": "2026-11-29",
+    "downloads": "2026-11-29",
+    "views": "2026-11-29",
+    "clones": "2026-11-29",
+    "referrers": "2026-11-29",
+    "paths": "2026-11-29"
    }
   },
   "wi24rd-com/Wi24rd-Site-Kit": {
@@ -1983,6 +2139,10 @@
     "2026-11-27": {
      "count": 1,
      "uniques": 1
+    },
+    "2026-11-28": {
+     "count": 0,
+     "uniques": 0
     }
    },
    "clones": {
@@ -2065,6 +2225,10 @@
     "2026-11-27": {
      "count": 1,
      "uniques": 1
+    },
+    "2026-11-28": {
+     "count": 1,
+     "uniques": 1
     }
    },
    "referrers": {
@@ -2126,6 +2290,18 @@
      }
     ],
     "2026-11-28": [
+     {
+      "referrer": "github.com",
+      "count": 2,
+      "uniques": 2
+     },
+     {
+      "referrer": "wi24rd.com",
+      "count": 1,
+      "uniques": 1
+     }
+    ],
+    "2026-11-29": [
      {
       "referrer": "github.com",
       "count": 2,
@@ -2232,6 +2408,23 @@
       "count": 1,
       "uniques": 1
      }
+    ],
+    "2026-11-29": [
+     {
+      "path": "/wi24rd-com/Wi24rd-Site-Kit",
+      "count": 5,
+      "uniques": 5
+     },
+     {
+      "path": "/wi24rd-com/Wi24rd-Site-Kit/actions/workflows/kvalitet.yml",
+      "count": 1,
+      "uniques": 1
+     },
+     {
+      "path": "/wi24rd-com/Wi24rd-Site-Kit/blob/main/docs/CLOUDFLARE-FEATURES.md",
+      "count": 1,
+      "uniques": 1
+     }
     ]
    },
    "downloads": {},
@@ -2243,18 +2436,18 @@
     }
    },
    "last_success": {
-    "meta": "2026-11-28",
-    "downloads": "2026-11-28",
-    "views": "2026-11-28",
-    "clones": "2026-11-28",
-    "referrers": "2026-11-28",
-    "paths": "2026-11-28"
+    "meta": "2026-11-29",
+    "downloads": "2026-11-29",
+    "views": "2026-11-29",
+    "clones": "2026-11-29",
+    "referrers": "2026-11-29",
+    "paths": "2026-11-29"
    }
   }
  },
  "health": {
-  "last_run": "2026-11-28T22:09:38Z",
-  "runs": 14,
+  "last_run": "2026-11-29T11:59:05Z",
+  "runs": 15,
   "last_errors": []
  }
 }

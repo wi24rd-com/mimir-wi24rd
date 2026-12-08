@@ -326,7 +326,8 @@
     "2026-12-04": [],
     "2026-12-05": [],
     "2026-12-06": [],
-    "2026-12-07": []
+    "2026-12-07": [],
+    "2026-12-08": []
    },
    "paths": {
     "2026-11-22": [
@@ -416,7 +417,8 @@
     "2026-12-04": [],
     "2026-12-05": [],
     "2026-12-06": [],
-    "2026-12-07": []
+    "2026-12-07": [],
+    "2026-12-08": []
    },
    "downloads": {
     "v1.0.0/Grimnir-1.0.0.txt": [
@@ -440,12 +442,12 @@
     }
    },
    "last_success": {
-    "meta": "2026-12-07",
-    "downloads": "2026-12-07",
-    "views": "2026-12-07",
-    "clones": "2026-12-07",
-    "referrers": "2026-12-07",
-    "paths": "2026-12-07"
+    "meta": "2026-12-08",
+    "downloads": "2026-12-08",
+    "views": "2026-12-08",
+    "clones": "2026-12-08",
+    "referrers": "2026-12-08",
+    "paths": "2026-12-08"
    }
   },
   "wi24rd-com/huginn-muninn": {
@@ -791,7 +793,8 @@
       "uniques": 1
      }
     ],
-    "2026-12-07": []
+    "2026-12-07": [],
+    "2026-12-08": []
    },
    "paths": {
     "2026-11-22": [
@@ -1625,6 +1628,58 @@
       "count": 1,
       "uniques": 1
      }
+    ],
+    "2026-12-08": [
+     {
+      "path": "/wi24rd-com/huginn-muninn/actions",
+      "count": 1,
+      "uniques": 1
+     },
+     {
+      "path": "/wi24rd-com/huginn-muninn/blob/main/docs/manual/en/00-index.md",
+      "count": 1,
+      "uniques": 1
+     },
+     {
+      "path": "/wi24rd-com/huginn-muninn/blob/main/docs/manual/en/10-foer-du-starter.md",
+      "count": 1,
+      "uniques": 1
+     },
+     {
+      "path": "/wi24rd-com/huginn-muninn/blob/main/docs/manual/en/20-installation.md",
+      "count": 1,
+      "uniques": 1
+     },
+     {
+      "path": "/wi24rd-com/huginn-muninn/blob/main/docs/manual/en/31-cloudflare.md",
+      "count": 1,
+      "uniques": 1
+     },
+     {
+      "path": "/wi24rd-com/huginn-muninn/blob/main/docs/manual/en/40-visninger/login.md",
+      "count": 1,
+      "uniques": 1
+     },
+     {
+      "path": "/wi24rd-com/huginn-muninn/blob/main/docs/manual/en/40-visninger/robotter.md",
+      "count": 1,
+      "uniques": 1
+     },
+     {
+      "path": "/wi24rd-com/huginn-muninn/blob/main/docs/manual/en/40-visninger/siden-sidst.md",
+      "count": 1,
+      "uniques": 1
+     },
+     {
+      "path": "/wi24rd-com/huginn-muninn/blob/main/docs/manual/en/40-visninger/teknologi.md",
+      "count": 1,
+      "uniques": 1
+     },
+     {
+      "path": "/wi24rd-com/huginn-muninn/blob/main/docs/manual/en/50-indstillinger.md",
+      "count": 1,
+      "uniques": 1
+     }
     ]
    },
    "downloads": {
@@ -1659,12 +1714,12 @@
     }
    },
    "last_success": {
-    "meta": "2026-12-07",
-    "downloads": "2026-12-07",
-    "views": "2026-12-07",
-    "clones": "2026-12-07",
-    "referrers": "2026-12-07",
-    "paths": "2026-12-07"
+    "meta": "2026-12-08",
+    "downloads": "2026-12-08",
+    "views": "2026-12-08",
+    "clones": "2026-12-08",
+    "referrers": "2026-12-08",
+    "paths": "2026-12-08"
    }
   },
   "wi24rd-com/mimir": {
@@ -2031,6 +2086,18 @@
      }
     ],
     "2026-12-07": [
+     {
+      "referrer": "github.com",
+      "count": 1,
+      "uniques": 1
+     },
+     {
+      "referrer": "w24labs.com",
+      "count": 1,
+      "uniques": 1
+     }
+    ],
+    "2026-12-08": [
      {
       "referrer": "github.com",
       "count": 1,
@@ -2535,6 +2602,23 @@
       "count": 1,
       "uniques": 1
      }
+    ],
+    "2026-12-08": [
+     {
+      "path": "/wi24rd-com/mimir",
+      "count": 1,
+      "uniques": 1
+     },
+     {
+      "path": "/wi24rd-com/mimir/actions",
+      "count": 1,
+      "uniques": 1
+     },
+     {
+      "path": "/wi24rd-com/mimir/releases",
+      "count": 1,
+      "uniques": 1
+     }
     ]
    },
    "downloads": {},
@@ -2546,12 +2630,12 @@
     }
    },
    "last_success": {
-    "meta": "2026-12-07",
-    "downloads": "2026-12-07",
-    "views": "2026-12-07",
-    "clones": "2026-12-07",
-    "referrers": "2026-12-07",
-    "paths": "2026-12-07"
+    "meta": "2026-12-08",
+    "downloads": "2026-12-08",
+    "views": "2026-12-08",
+    "clones": "2026-12-08",
+    "referrers": "2026-12-08",
+    "paths": "2026-12-08"
    }
   },
   "wi24rd-com/wi24rd-com": {
@@ -2807,7 +2891,8 @@
     "2026-12-04": [],
     "2026-12-05": [],
     "2026-12-06": [],
-    "2026-12-07": []
+    "2026-12-07": [],
+    "2026-12-08": []
    },
    "paths": {
     "2026-11-22": [],
@@ -2825,7 +2910,8 @@
     "2026-12-04": [],
     "2026-12-05": [],
     "2026-12-06": [],
-    "2026-12-07": []
+    "2026-12-07": [],
+    "2026-12-08": []
    },
    "downloads": {},
    "meta": {
@@ -2836,12 +2922,12 @@
     }
    },
    "last_success": {
-    "meta": "2026-12-07",
-    "downloads": "2026-12-07",
-    "views": "2026-12-07",
-    "clones": "2026-12-07",
-    "referrers": "2026-12-07",
-    "paths": "2026-12-07"
+    "meta": "2026-12-08",
+    "downloads": "2026-12-08",
+    "views": "2026-12-08",
+    "clones": "2026-12-08",
+    "referrers": "2026-12-08",
+    "paths": "2026-12-08"
    }
   },
   "wi24rd-com/Wi24rd-FTP": {
@@ -3139,7 +3225,8 @@
     "2026-12-04": [],
     "2026-12-05": [],
     "2026-12-06": [],
-    "2026-12-07": []
+    "2026-12-07": [],
+    "2026-12-08": []
    },
    "paths": {
     "2026-11-22": [
@@ -3234,7 +3321,8 @@
     "2026-12-04": [],
     "2026-12-05": [],
     "2026-12-06": [],
-    "2026-12-07": []
+    "2026-12-07": [],
+    "2026-12-08": []
    },
    "downloads": {
     "v1.0.1/SHA256SUMS.txt": [
@@ -3264,12 +3352,12 @@
     }
    },
    "last_success": {
-    "meta": "2026-12-07",
-    "downloads": "2026-12-07",
-    "views": "2026-12-07",
-    "clones": "2026-12-07",
-    "referrers": "2026-12-07",
-    "paths": "2026-12-07"
+    "meta": "2026-12-08",
+    "downloads": "2026-12-08",
+    "views": "2026-12-08",
+    "clones": "2026-12-08",
+    "referrers": "2026-12-08",
+    "paths": "2026-12-08"
    }
   },
   "wi24rd-com/Wi24rd-Site-Kit": {
@@ -3706,6 +3794,23 @@
       "count": 1,
       "uniques": 1
      }
+    ],
+    "2026-12-08": [
+     {
+      "referrer": "wi24rd.com",
+      "count": 2,
+      "uniques": 2
+     },
+     {
+      "referrer": "github.com",
+      "count": 1,
+      "uniques": 1
+     },
+     {
+      "referrer": "tingsvad.dk",
+      "count": 1,
+      "uniques": 1
+     }
     ]
    },
    "paths": {
@@ -3970,6 +4075,33 @@
       "count": 1,
       "uniques": 1
      }
+    ],
+    "2026-12-08": [
+     {
+      "path": "/wi24rd-com/Wi24rd-Site-Kit",
+      "count": 4,
+      "uniques": 4
+     },
+     {
+      "path": "/wi24rd-com/Wi24rd-Site-Kit/blob/main/docs/CLOUDFLARE-FEATURES.md",
+      "count": 1,
+      "uniques": 1
+     },
+     {
+      "path": "/wi24rd-com/Wi24rd-Site-Kit/blob/main/docs/da/BYG-DIN-EGEN.md",
+      "count": 1,
+      "uniques": 1
+     },
+     {
+      "path": "/wi24rd-com/Wi24rd-Site-Kit/issues/38",
+      "count": 1,
+      "uniques": 1
+     },
+     {
+      "path": "/wi24rd-com/Wi24rd-Site-Kit/issues/40",
+      "count": 1,
+      "uniques": 1
+     }
     ]
    },
    "downloads": {},
@@ -3981,18 +4113,18 @@
     }
    },
    "last_success": {
-    "meta": "2026-12-07",
-    "downloads": "2026-12-07",
-    "views": "2026-12-07",
-    "clones": "2026-12-07",
-    "referrers": "2026-12-07",
-    "paths": "2026-12-07"
+    "meta": "2026-12-08",
+    "downloads": "2026-12-08",
+    "views": "2026-12-08",
+    "clones": "2026-12-08",
+    "referrers": "2026-12-08",
+    "paths": "2026-12-08"
    }
   }
  },
  "health": {
-  "last_run": "2026-12-07T13:32:01Z",
-  "runs": 27,
+  "last_run": "2026-12-08T04:25:23Z",
+  "runs": 28,
   "last_errors": []
  }
 }

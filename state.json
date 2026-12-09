@@ -122,6 +122,10 @@
     "2026-12-07": {
      "count": 0,
      "uniques": 0
+    },
+    "2026-12-08": {
+     "count": 0,
+     "uniques": 0
     }
    },
    "clones": {
@@ -244,6 +248,10 @@
     "2026-12-07": {
      "count": 1,
      "uniques": 1
+    },
+    "2026-12-08": {
+     "count": 2,
+     "uniques": 2
     }
    },
    "referrers": {
@@ -581,6 +589,10 @@
     "2026-12-07": {
      "count": 0,
      "uniques": 0
+    },
+    "2026-12-08": {
+     "count": 1,
+     "uniques": 1
     }
    },
    "clones": {
@@ -702,6 +714,10 @@
     },
     "2026-12-07": {
      "count": 2,
+     "uniques": 1
+    },
+    "2026-12-08": {
+     "count": 1,
      "uniques": 1
     }
    },
@@ -1702,6 +1718,11 @@
     ],
     "2026-12-09": [
      {
+      "path": "/wi24rd-com/huginn-muninn",
+      "count": 1,
+      "uniques": 1
+     },
+     {
       "path": "/wi24rd-com/huginn-muninn/actions",
       "count": 1,
       "uniques": 1
@@ -1743,11 +1764,6 @@
      },
      {
       "path": "/wi24rd-com/huginn-muninn/blob/main/docs/manual/en/40-visninger/teknologi.md",
-      "count": 1,
-      "uniques": 1
-     },
-     {
-      "path": "/wi24rd-com/huginn-muninn/blob/main/docs/manual/en/50-indstillinger.md",
       "count": 1,
       "uniques": 1
      }
@@ -1914,6 +1930,10 @@
     "2026-12-07": {
      "count": 0,
      "uniques": 0
+    },
+    "2026-12-08": {
+     "count": 0,
+     "uniques": 0
     }
    },
    "clones": {
@@ -2036,6 +2056,10 @@
     "2026-12-07": {
      "count": 0,
      "uniques": 0
+    },
+    "2026-12-08": {
+     "count": 1,
+     "uniques": 1
     }
    },
    "referrers": {
@@ -2852,6 +2876,10 @@
     "2026-12-07": {
      "count": 0,
      "uniques": 0
+    },
+    "2026-12-08": {
+     "count": 0,
+     "uniques": 0
     }
    },
    "clones": {
@@ -2972,6 +3000,10 @@
      "uniques": 1
     },
     "2026-12-07": {
+     "count": 0,
+     "uniques": 0
+    },
+    "2026-12-08": {
      "count": 0,
      "uniques": 0
     }
@@ -3154,6 +3186,10 @@
     "2026-12-07": {
      "count": 0,
      "uniques": 0
+    },
+    "2026-12-08": {
+     "count": 0,
+     "uniques": 0
     }
    },
    "clones": {
@@ -3276,6 +3312,10 @@
     "2026-12-07": {
      "count": 1,
      "uniques": 1
+    },
+    "2026-12-08": {
+     "count": 0,
+     "uniques": 0
     }
    },
    "referrers": {
@@ -3594,6 +3634,10 @@
     "2026-12-07": {
      "count": 1,
      "uniques": 1
+    },
+    "2026-12-08": {
+     "count": 3,
+     "uniques": 1
     }
    },
    "clones": {
@@ -3716,6 +3760,10 @@
     "2026-12-07": {
      "count": 1,
      "uniques": 1
+    },
+    "2026-12-08": {
+     "count": 4,
+     "uniques": 3
     }
    },
    "referrers": {
@@ -4253,12 +4301,17 @@
       "uniques": 3
      },
      {
-      "path": "/wi24rd-com/Wi24rd-Site-Kit/blob/main/docs/CLOUDFLARE-FEATURES.md",
+      "path": "/wi24rd-com/Wi24rd-Site-Kit/blob/main/docs/da/BYG-DIN-EGEN.md",
+      "count": 3,
+      "uniques": 2
+     },
+     {
+      "path": "/wi24rd-com/Wi24rd-Site-Kit/blob/main/docs/BUILD-YOUR-OWN.md",
       "count": 1,
       "uniques": 1
      },
      {
-      "path": "/wi24rd-com/Wi24rd-Site-Kit/blob/main/docs/da/BYG-DIN-EGEN.md",
+      "path": "/wi24rd-com/Wi24rd-Site-Kit/blob/main/docs/CLOUDFLARE-FEATURES.md",
       "count": 1,
       "uniques": 1
      },
@@ -4293,8 +4346,8 @@
   }
  },
  "health": {
-  "last_run": "2026-12-09T01:18:58Z",
-  "runs": 29,
+  "last_run": "2026-12-09T16:50:01Z",
+  "runs": 30,
   "last_errors": []
  }
 }

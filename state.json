@@ -713,6 +713,10 @@
     "2026-12-15": {
      "count": 0,
      "uniques": 0
+    },
+    "2026-12-16": {
+     "count": 0,
+     "uniques": 0
     }
    },
    "clones": {
@@ -867,6 +871,10 @@
     "2026-12-15": {
      "count": 0,
      "uniques": 0
+    },
+    "2026-12-16": {
+     "count": 2,
+     "uniques": 2
     }
    },
    "referrers": {
@@ -4477,6 +4485,10 @@
     "2026-12-15": {
      "count": 0,
      "uniques": 0
+    },
+    "2026-12-16": {
+     "count": 1,
+     "uniques": 1
     }
    },
    "clones": {
@@ -4629,6 +4641,10 @@
      "uniques": 2
     },
     "2026-12-15": {
+     "count": 1,
+     "uniques": 1
+    },
+    "2026-12-16": {
      "count": 1,
      "uniques": 1
     }
@@ -5020,6 +5036,11 @@
      }
     ],
     "2026-12-17": [
+     {
+      "referrer": "github.com",
+      "count": 1,
+      "uniques": 1
+     },
      {
       "referrer": "tingsvad.dk",
       "count": 1,
@@ -5561,8 +5582,8 @@
     "2026-12-17": [
      {
       "path": "/wi24rd-com/Wi24rd-Site-Kit",
-      "count": 5,
-      "uniques": 4
+      "count": 6,
+      "uniques": 5
      },
      {
       "path": "/wi24rd-com/Wi24rd-Site-Kit/blob/main/docs/da/BYG-DIN-EGEN.md",
@@ -5605,8 +5626,8 @@
   }
  },
  "health": {
-  "last_run": "2026-12-17T09:55:04Z",
-  "runs": 39,
+  "last_run": "2026-12-17T19:45:43Z",
+  "runs": 40,
   "last_errors": []
  }
 }

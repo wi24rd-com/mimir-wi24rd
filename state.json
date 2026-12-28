@@ -198,6 +198,10 @@
     "2026-12-26": {
      "count": 0,
      "uniques": 0
+    },
+    "2026-12-27": {
+     "count": 0,
+     "uniques": 0
     }
    },
    "clones": {
@@ -396,6 +400,10 @@
     "2026-12-26": {
      "count": 0,
      "uniques": 0
+    },
+    "2026-12-27": {
+     "count": 0,
+     "uniques": 0
     }
    },
    "referrers": {
@@ -506,7 +514,8 @@
     "2026-12-24": [],
     "2026-12-25": [],
     "2026-12-26": [],
-    "2026-12-27": []
+    "2026-12-27": [],
+    "2026-12-28": []
    },
    "paths": {
     "2026-11-22": [
@@ -688,6 +697,13 @@
       "count": 1,
       "uniques": 1
      }
+    ],
+    "2026-12-28": [
+     {
+      "path": "/wi24rd-com/grimnir",
+      "count": 1,
+      "uniques": 1
+     }
     ]
    },
    "downloads": {
@@ -712,12 +728,12 @@
     }
    },
    "last_success": {
-    "meta": "2026-12-27",
-    "downloads": "2026-12-27",
-    "views": "2026-12-27",
-    "clones": "2026-12-27",
-    "referrers": "2026-12-27",
-    "paths": "2026-12-27"
+    "meta": "2026-12-28",
+    "downloads": "2026-12-28",
+    "views": "2026-12-28",
+    "clones": "2026-12-28",
+    "referrers": "2026-12-28",
+    "paths": "2026-12-28"
    }
   },
   "wi24rd-com/huginn-muninn": {
@@ -915,6 +931,10 @@
      "uniques": 0
     },
     "2026-12-26": {
+     "count": 0,
+     "uniques": 0
+    },
+    "2026-12-27": {
      "count": 0,
      "uniques": 0
     }
@@ -1115,6 +1135,10 @@
     "2026-12-26": {
      "count": 0,
      "uniques": 0
+    },
+    "2026-12-27": {
+     "count": 0,
+     "uniques": 0
     }
    },
    "referrers": {
@@ -1243,7 +1267,8 @@
     "2026-12-24": [],
     "2026-12-25": [],
     "2026-12-26": [],
-    "2026-12-27": []
+    "2026-12-27": [],
+    "2026-12-28": []
    },
    "paths": {
     "2026-11-22": [
@@ -2565,6 +2590,13 @@
       "count": 1,
       "uniques": 1
      }
+    ],
+    "2026-12-28": [
+     {
+      "path": "/wi24rd-com/huginn-muninn/blob/main/docs/manual/en/31-cloudflare.md",
+      "count": 1,
+      "uniques": 1
+     }
     ]
    },
    "downloads": {
@@ -2599,12 +2631,12 @@
     }
    },
    "last_success": {
-    "meta": "2026-12-27",
-    "downloads": "2026-12-27",
-    "views": "2026-12-27",
-    "clones": "2026-12-27",
-    "referrers": "2026-12-27",
-    "paths": "2026-12-27"
+    "meta": "2026-12-28",
+    "downloads": "2026-12-28",
+    "views": "2026-12-28",
+    "clones": "2026-12-28",
+    "referrers": "2026-12-28",
+    "paths": "2026-12-28"
    }
   },
   "wi24rd-com/mimir": {
@@ -2802,6 +2834,10 @@
      "uniques": 0
     },
     "2026-12-26": {
+     "count": 0,
+     "uniques": 0
+    },
+    "2026-12-27": {
      "count": 0,
      "uniques": 0
     }
@@ -3002,6 +3038,10 @@
     "2026-12-26": {
      "count": 0,
      "uniques": 0
+    },
+    "2026-12-27": {
+     "count": 1,
+     "uniques": 1
     }
    },
    "referrers": {
@@ -3220,7 +3260,8 @@
     "2026-12-24": [],
     "2026-12-25": [],
     "2026-12-26": [],
-    "2026-12-27": []
+    "2026-12-27": [],
+    "2026-12-28": []
    },
    "paths": {
     "2026-11-22": [
@@ -3869,6 +3910,13 @@
       "count": 4,
       "uniques": 2
      }
+    ],
+    "2026-12-28": [
+     {
+      "path": "/wi24rd-com/mimir",
+      "count": 4,
+      "uniques": 2
+     }
     ]
    },
    "downloads": {},
@@ -3880,12 +3928,12 @@
     }
    },
    "last_success": {
-    "meta": "2026-12-27",
-    "downloads": "2026-12-27",
-    "views": "2026-12-27",
-    "clones": "2026-12-27",
-    "referrers": "2026-12-27",
-    "paths": "2026-12-27"
+    "meta": "2026-12-28",
+    "downloads": "2026-12-28",
+    "views": "2026-12-28",
+    "clones": "2026-12-28",
+    "referrers": "2026-12-28",
+    "paths": "2026-12-28"
    }
   },
   "wi24rd-com/wi24rd-com": {
@@ -4083,6 +4131,10 @@
      "uniques": 0
     },
     "2026-12-26": {
+     "count": 0,
+     "uniques": 0
+    },
+    "2026-12-27": {
      "count": 0,
      "uniques": 0
     }
@@ -4283,6 +4335,10 @@
     "2026-12-26": {
      "count": 0,
      "uniques": 0
+    },
+    "2026-12-27": {
+     "count": 0,
+     "uniques": 0
     }
    },
    "referrers": {
@@ -4321,7 +4377,8 @@
     "2026-12-24": [],
     "2026-12-25": [],
     "2026-12-26": [],
-    "2026-12-27": []
+    "2026-12-27": [],
+    "2026-12-28": []
    },
    "paths": {
     "2026-11-22": [],
@@ -4359,7 +4416,8 @@
     "2026-12-24": [],
     "2026-12-25": [],
     "2026-12-26": [],
-    "2026-12-27": []
+    "2026-12-27": [],
+    "2026-12-28": []
    },
    "downloads": {},
    "meta": {
@@ -4370,12 +4428,12 @@
     }
    },
    "last_success": {
-    "meta": "2026-12-27",
-    "downloads": "2026-12-27",
-    "views": "2026-12-27",
-    "clones": "2026-12-27",
-    "referrers": "2026-12-27",
-    "paths": "2026-12-27"
+    "meta": "2026-12-28",
+    "downloads": "2026-12-28",
+    "views": "2026-12-28",
+    "clones": "2026-12-28",
+    "referrers": "2026-12-28",
+    "paths": "2026-12-28"
    }
   },
   "wi24rd-com/Wi24rd-FTP": {
@@ -4573,6 +4631,10 @@
      "uniques": 0
     },
     "2026-12-26": {
+     "count": 0,
+     "uniques": 0
+    },
+    "2026-12-27": {
      "count": 0,
      "uniques": 0
     }
@@ -4773,6 +4835,10 @@
     "2026-12-26": {
      "count": 0,
      "uniques": 0
+    },
+    "2026-12-27": {
+     "count": 0,
+     "uniques": 0
     }
    },
    "referrers": {
@@ -4878,6 +4944,13 @@
      }
     ],
     "2026-12-27": [
+     {
+      "referrer": "github.com",
+      "count": 1,
+      "uniques": 1
+     }
+    ],
+    "2026-12-28": [
      {
       "referrer": "github.com",
       "count": 1,
@@ -5028,6 +5101,13 @@
       "count": 1,
       "uniques": 1
      }
+    ],
+    "2026-12-28": [
+     {
+      "path": "/wi24rd-com/Wi24rd-FTP",
+      "count": 1,
+      "uniques": 1
+     }
     ]
    },
    "downloads": {
@@ -5062,12 +5142,12 @@
     }
    },
    "last_success": {
-    "meta": "2026-12-27",
-    "downloads": "2026-12-27",
-    "views": "2026-12-27",
-    "clones": "2026-12-27",
-    "referrers": "2026-12-27",
-    "paths": "2026-12-27"
+    "meta": "2026-12-28",
+    "downloads": "2026-12-28",
+    "views": "2026-12-28",
+    "clones": "2026-12-28",
+    "referrers": "2026-12-28",
+    "paths": "2026-12-28"
    }
   },
   "wi24rd-com/Wi24rd-Site-Kit": {
@@ -5265,6 +5345,10 @@
      "uniques": 1
     },
     "2026-12-26": {
+     "count": 0,
+     "uniques": 0
+    },
+    "2026-12-27": {
      "count": 0,
      "uniques": 0
     }
@@ -5465,6 +5549,10 @@
     "2026-12-26": {
      "count": 1,
      "uniques": 1
+    },
+    "2026-12-27": {
+     "count": 6,
+     "uniques": 5
     }
    },
    "referrers": {
@@ -5999,6 +6087,18 @@
      }
     ],
     "2026-12-27": [
+     {
+      "referrer": "tingsvad.dk",
+      "count": 2,
+      "uniques": 1
+     },
+     {
+      "referrer": "github.com",
+      "count": 1,
+      "uniques": 1
+     }
+    ],
+    "2026-12-28": [
      {
       "referrer": "tingsvad.dk",
       "count": 2,
@@ -6788,6 +6888,38 @@
       "count": 1,
       "uniques": 1
      }
+    ],
+    "2026-12-28": [
+     {
+      "path": "/wi24rd-com/Wi24rd-Site-Kit",
+      "count": 4,
+      "uniques": 4
+     },
+     {
+      "path": "/wi24rd-com/Wi24rd-Site-Kit/blob/main/LICENSING.md",
+      "count": 1,
+      "uniques": 1
+     },
+     {
+      "path": "/wi24rd-com/Wi24rd-Site-Kit/issues/57",
+      "count": 1,
+      "uniques": 1
+     },
+     {
+      "path": "/wi24rd-com/Wi24rd-Site-Kit/issues/58",
+      "count": 1,
+      "uniques": 1
+     },
+     {
+      "path": "/wi24rd-com/Wi24rd-Site-Kit/issues/59",
+      "count": 1,
+      "uniques": 1
+     },
+     {
+      "path": "/wi24rd-com/Wi24rd-Site-Kit/issues/60",
+      "count": 1,
+      "uniques": 1
+     }
     ]
    },
    "downloads": {},
@@ -6799,18 +6931,18 @@
     }
    },
    "last_success": {
-    "meta": "2026-12-27",
-    "downloads": "2026-12-27",
-    "views": "2026-12-27",
-    "clones": "2026-12-27",
-    "referrers": "2026-12-27",
-    "paths": "2026-12-27"
+    "meta": "2026-12-28",
+    "downloads": "2026-12-28",
+    "views": "2026-12-28",
+    "clones": "2026-12-28",
+    "referrers": "2026-12-28",
+    "paths": "2026-12-28"
    }
   }
  },
  "health": {
-  "last_run": "2026-12-27T19:49:56Z",
-  "runs": 60,
+  "last_run": "2026-12-28T11:36:27Z",
+  "runs": 61,
   "last_errors": []
  }
 }
